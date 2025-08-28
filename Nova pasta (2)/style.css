@@ -1,0 +1,95 @@
+*{
+
+  text-align: center;
+}
+
+
+h1 {
+    color: rgb(230, 146, 21);
+    text-align: center;
+  }
+  
+  .texto  {
+    color: rgb(84, 245, 35);
+  }
+  
+  
+  
+  #paragrafo {
+    font-style: italic;
+    color: blueviolet;
+  }
+  
+  .pri :first-child {
+    background-color: rgb(155, 155, 34); 
+     color: rgb(233, 139, 139);
+  }
+  .pri :nth-child(2) {
+    background-color: rgb(58, 137, 189);
+    color: rgb(189, 50, 50);
+  }
+  
+  .pri > h1 {
+    border: 1px solid black;
+    margin-right: 450px;
+    margin-left: 450px;
+   
+  }
+  ol{
+    list-style-position: inside;
+  }
+  ul{
+    list-style-position: inside;
+    text-align: left;
+  }
+ 
+  .seg :first-child {
+
+
+    color: rgb(224, 156, 9);
+  }
+  .seg :last-child {
+
+
+    color: #e21010;
+  }
+
+  .sec :nth-child(2) {
+
+    color: rgb(34, 110, 34);
+    margin-left: 450px;
+    margin-right: 450px;
+  }
+  
+  
+  
+ 
+  
+  .classeum {
+    display: block;
+    padding: 20px;
+    margin: 10px;
+    box-sizing: border-box;
+  }
+  
+  .classedois {
+    margin-block: 30px;
+    padding-inline: 15px;
+    border: 2px solid #333;
+    box-sizing: border-box;
+  }
+  
+  ol {
+    margin: 10px 20px 30px 40px;
+  }
+  
+  section {
+    padding: 10px 15px;
+  }
+  
+  #paragrafo-unico {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    margin-right: 40px;
+  }

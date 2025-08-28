@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>parte 2 atv</title>
+</head>
+<body>
+    <header>
+
+        <h1>links</h1>
+        <nav>
+            <ul>
+                <li> <a href="#inicio">inicio do conteúdo</a></li>
+                <li> <a href="#paragrafo"> Margin, padding e border</a></li>
+            </ul>
+        </nav>
+        </header>
+   <section id="inicio">
+  <div class="classeum, pri">
+    <h1>conteudo novo</h1>
+    <h1>resumo geral</h1>
+    <h2>Cascata no css</h2>
+    <p class="texto">É a forma como o navegador decide qual estilo aplicar quando há conflitos. Regras seguem prioridade: estilos do navegador < estilos externos < estilos internos < inline, e em caso de empate, vence a maior especificidade ou a última regra escrita.</p>
+    <h2>Especificidade</h2>
+    <p class="texto">Mede o “peso” de um seletor. Tag (p, h1) tem menor peso, classe (.classe) tem peso intermediário, id (#id) tem peso maior. Quanto mais específico, mais prioridade no estilo.</p>
+    <h2>Combinações de seletores</h2>
+    <p class="texto">Espaço: .primeiro h1 → seleciona qualquer h1 dentro de .primeiro.
+
+Filho direto: .primeira > h1 → pega apenas h1 que seja filho imediato.
+
+Irmão adjacente: .primeira h1 + h1 → pega h1 logo após outro h1 dentro de .primeira.</p>
+<h2>Pseudo-classes</h2>
+    <p class="texto">:first-child → seleciona o primeiro filho do elemento pai.
+
+:last-child → seleciona o último filho do elemento pai.
+
+:nth-child(n) → seleciona o filho na posição n.
+
+:nth-of-type(n) → seleciona o n-ésimo filho de um mesmo tipo de elemento.</p>
+<h2>Display inline vs block</h2>
+    <p class="texto">Inline: elementos ficam na mesma linha, não aceitam width/height, margin funciona só horizontal.
+
+Block: ocupa linha inteira, aceita todas as propriedades de box (margin, padding, width, height).</p>
+<h2>Elementos padrão</h2>
+    <p class="texto">Inline: span, a, strong, em.
+
+Block: div, p, section, h1–h6, ul, li.</p>
+
+    <p id="paragrafo">agora irei explicar de forma um pouco mais detalhada margin, padding e border</p>
+  </div>
+
+  <div class="classedois, seg">
+    <h2>Margin, padding e border</h2>
+    <p>Margin: espaço externo.
+
+Padding: espaço interno.
+
+Border: linha ao redor do conteúdo.</p>
+<h3>Shorthand</h3>
+<p>1 valor = todos os lados iguais.
+
+2 valores = (top/bottom) (left/right).
+
+3 valores = (top) (left/right) (bottom).
+
+4 valores = (top) (right) (bottom) (left).</p>
+   
+    <ol>
+      <li> -top
+
+Aplica a propriedade apenas no topo (parte superior).
+Ex: margin-top: 10px; → cria espaço acima do elemento./li>
+      <li> -right
+
+Aplica a propriedade apenas na direita.
+Ex: padding-right: 20px; → cria espaço interno do lado direito.</li>
+      <li> -bottom
+
+Aplica a propriedade apenas na parte inferior.
+Ex: margin-bottom: 15px; → cria espaço abaixo do elemento.</li>
+      <li> -left
+
+Aplica a propriedade apenas na esquerda.
+Ex: border-left: 2px solid black; → adiciona borda apenas à esquerda.</li>
+<li> -inline
+
+Aplica no eixo horizontal (esquerda + direita) ao mesmo tempo.
+Ex: padding-inline: 30px; → adiciona espaço interno nos lados direito e esquerdo.</li>
+<li>-block
+
+Aplica no eixo vertical (topo + baixo) ao mesmo tempo.
+Ex: margin-block: 20px; → adiciona espaço acima e abaixo do elemento.</li>
+      </ol>
+    <section class="sec">
+        <h3>Resumindo</h3>
+      <p>top / right / bottom / left → controlam um lado específico.</p>
+      <p>inline → controla os lados horizontais (E + D).</p>
+      <p>block → controla os lados verticais (T + B).</p>
+    </section>
+  </div>
+  
+</body>
+</html>
